@@ -1,0 +1,20 @@
+[
+  {
+    "negara": "Indonesia",
+    "audio": "adzan_indonesia",
+    "arab": "الله أكبر الله أكبر",
+    "latin": "Allahu Akbar Allahu Akbar"
+  },
+  {
+    "negara": "Mesir",
+    "audio": "adzan_mesir",
+    "arab": "أشهد أن لا إله إلا الله",
+    "latin": "Asyhadu an la ilaha illallah"
+  },
+  {
+    "negara": "Turki",
+    "audio": "adzan_turki",
+    "arab": "حي على الصلاة",
+    "latin": "Hayya 'alash shalah"
+  }
+]
